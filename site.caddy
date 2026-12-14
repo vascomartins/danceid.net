@@ -1,0 +1,17 @@
+# DanceID website, served by the Caddy of the Lusitango server (lusitango-platform, SITES_DIR).
+# The server keeps this repo in /opt/sites/danceid.net; Caddy sees it as /sites/danceid.net.
+danceid.net {
+	encode zstd gzip
+	root * /sites/danceid.net/public
+	file_server
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+}
+
+www.danceid.net {
+	redir https://danceid.net{uri} permanent
+}
