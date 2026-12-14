@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DanceID · The festival app for dancers</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <meta name="description" content="DanceID is a festival app for social dance events: tickets, program, classes with partner finding, shared rooms, messages and travel help for dancers who come from abroad." />
+  <meta name='impact-site-verification' value='b5736a08-406c-4726-9fa0-88b936584f98'>
+  <style>
+    :root { --ink: #1E1440; --muted: #5A5470; --red: #DC0121; --violet: #6D187D; --blue: #1919DD; --grad: linear-gradient(90deg, #DC0121, #6D187D 50%, #1919DD); --bg: #F8F7FC; --line: #E6E3F2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 0 22px; }
+    header { background: var(--grad) top / 100% 6px no-repeat, #FFFFFF; padding: 64px 0 56px; border-bottom: 1px solid var(--line); }
+    .logo { display: block; width: min(340px, 80vw); height: auto; }
+    h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 28px 0 14px; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    header p { font-size: 19px; max-width: 640px; color: var(--muted); margin: 0; }
+    section { padding: 52px 0 8px; }
+    h2 { font-size: 26px; margin: 0 0 18px; color: var(--ink); }
+    h2::after { content: ''; display: block; width: 56px; height: 4px; border-radius: 2px; background: var(--grad); margin-top: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 20px; box-shadow: 0 6px 18px rgba(30, 20, 64, .06); }
+    .card h3 { margin: 6px 0 6px; font-size: 17px; }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; }
+    .ico { font-size: 26px; }
+    .fest { display: flex; gap: 18px; align-items: flex-start; flex-wrap: wrap; }
+    .fest .card { flex: 1 1 320px; }
+    .tag { display: inline-block; font-size: 12px; font-weight: 700; color: #fff; background: var(--grad); border-radius: 99px; padding: 3px 10px; }
+    p.lead { font-size: 17px; color: var(--muted); max-width: 680px; }
+    footer { margin-top: 56px; padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+    a { color: var(--blue); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <img class="logo" src="danceid-logo.png" alt="DanceID" width="594" height="121" />
+      <h1>The festival app for dancers</h1>
+      <p>One app for social dance festivals: tickets, program, classes, partner finding, shared rooms and everything dancers need to travel to the event.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>For dancers</h2>
+      <div class="grid">
+        <div class="card"><div class="ico">🎟️</div><h3>Tickets on the phone</h3><p>Buy passes, milonga nights and show seats, and enter with a QR code at the door.</p></div>
+        <div class="card"><div class="ico">💃</div><h3>Classes &amp; partners</h3><p>Book workshops by level and find a leader or follower for each class.</p></div>
+        <div class="card"><div class="ico">📅</div><h3>Program &amp; artists</h3><p>The full schedule, venues and artists, with live updates from the organizers.</p></div>
+        <div class="card"><div class="ico">🛏️</div><h3>Share a room</h3><p>Dancers with a spare bed host dancers who need one, close to the venues.</p></div>
+        <div class="card"><div class="ico">✈️</div><h3>Travel &amp; stay</h3><p>Most dancers travel to the festival: flights, trains, airport pickups, hotels near the venue and things to do in the city.</p></div>
+        <div class="card"><div class="ico">💬</div><h3>Messages</h3><p>Talk to other dancers and to the festival team inside the app.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>For organizers</h2>
+      <p class="lead">Each festival gets its own branded app and web address, with a management area for sales, prices, class places, door check-in, announcements and the festival team.</p>
+    </section>
+
+    <section>
+      <h2>Festivals on DanceID</h2>
+      <div class="fest">
+        <div class="card">
+          <span class="tag">26 – 30 May 2027 · Lisbon, Portugal</span>
+          <h3>Lisbon Tango Festival</h3>
+          <p>Five days of Argentine tango in Lisbon: workshops with international maestros, milongas every night and a Tango &amp; Fado live show at the historic Voz do Operário ballroom. Dancers come from all over Europe and beyond.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      DanceID · Blueaukbit, Lda · Portugal · <a href="mailto:vasco.martins@aukbit.com">vasco.martins@aukbit.com</a>
+    </div>
+  </footer>
+</body>
+</html>
