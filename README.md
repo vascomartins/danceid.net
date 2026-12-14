@@ -13,4 +13,4 @@ git clone https://github.com/vascomartins/danceid.net /opt/sites/danceid.net
 cd /opt/lusitango && echo "SITES_DIR=/opt/sites" >> .env && ./scripts/update.sh
 ```
 
-DNS at Namecheap: `@` ALIAS and `www` CNAME to `lusitango.duckdns.org.` (follows the server's home IP).
+DNS at Namecheap: `@`, `www` and `*` are "A + Dynamic DNS" records, kept on the server's home IP by `scripts/namecheap-ddns.sh` in lusitango-platform.
