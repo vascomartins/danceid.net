@@ -3,79 +3,107 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>DanceID · The festival app for dancers</title>
+  <title>DanceID · Your dance festival, in its own app</title>
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <meta name="description" content="DanceID is a festival app for social dance events: tickets, program, classes with partner finding, shared rooms, messages and travel help for dancers who come from abroad." />
+  <meta name="description" content="DanceID gives dance festivals their own app: tickets and QR check-in, classes balanced by leaders and followers, shared rooms and messages with dancers." />
   <meta name='impact-site-verification' value='178059d5-8a2f-4f41-bfb3-ea88dc097555'>
+  <meta name="theme-color" content="#0B0B0D" />
   <style>
-    :root { --ink: #1E1440; --muted: #5A5470; --red: #DC0121; --violet: #6D187D; --blue: #1919DD; --grad: linear-gradient(90deg, #DC0121, #6D187D 50%, #1919DD); --bg: #F8F7FC; --line: #E6E3F2; }
+    :root {
+      --bg: #0B0B0D; --panel: #121216; --line: #24242B; --text: #F2F1F5; --muted: #9A98A6; --dim: #6B6977;
+      --red: #DE0124; --magenta: #9C066A; --blue: #2B24FF;
+      --grad: linear-gradient(90deg, #FF2A47, #C2128A 50%, #5B52FF);
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
-    .wrap { max-width: 920px; margin: 0 auto; padding: 0 22px; }
-    header { background: var(--grad) top / 100% 6px no-repeat, #FFFFFF; padding: 64px 0 56px; border-bottom: 1px solid var(--line); }
-    .logo { display: block; width: min(340px, 80vw); height: auto; }
-    h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 28px 0 14px; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    header p { font-size: 19px; max-width: 640px; color: var(--muted); margin: 0; }
-    section { padding: 52px 0 8px; }
-    h2 { font-size: 26px; margin: 0 0 18px; color: var(--ink); }
-    h2::after { content: ''; display: block; width: 56px; height: 4px; border-radius: 2px; background: var(--grad); margin-top: 8px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
-    .card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 20px; box-shadow: 0 6px 18px rgba(30, 20, 64, .06); }
-    .card h3 { margin: 6px 0 6px; font-size: 17px; }
-    .card p { margin: 0; color: var(--muted); font-size: 15px; }
-    .ico { font-size: 26px; }
-    .fest { display: flex; gap: 18px; align-items: flex-start; flex-wrap: wrap; }
-    .fest .card { flex: 1 1 320px; }
-    .tag { display: inline-block; font-size: 12px; font-weight: 700; color: #fff; background: var(--grad); border-radius: 99px; padding: 3px 10px; }
-    p.lead { font-size: 17px; color: var(--muted); max-width: 680px; }
-    footer { margin-top: 56px; padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
-    a { color: var(--blue); }
+    html, body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    .frame { max-width: 1200px; margin: 0 auto; border-left: 1px solid var(--line); border-right: 1px solid var(--line); min-height: 100vh; display: flex; flex-direction: column; }
+    .mono { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+
+    nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 28px; border-bottom: 1px solid var(--line); }
+    nav img { height: 22px; width: auto; display: block; }
+    .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; border: 1px solid var(--line); font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; transition: background .15s, border-color .15s, color .15s; }
+    .btn:hover { border-color: #3a3a44; background: #17171c; }
+    .btn.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
+    .btn.primary:hover { background: #fff; }
+    nav .btn { padding: 10px 14px; }
+
+    .hero { flex: 1; display: grid; grid-template-columns: 1.15fr .85fr; border-bottom: 1px solid var(--line); }
+    .hero-copy { padding: 72px 48px 64px; display: flex; flex-direction: column; justify-content: center; border-right: 1px solid var(--line); }
+    h1 { font-size: clamp(48px, 7.4vw, 104px); line-height: .98; letter-spacing: -.035em; font-weight: 800; margin: 22px 0 26px; }
+    h1 .accent { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .lead { font-size: 18px; line-height: 1.6; color: var(--muted); max-width: 520px; margin: 0 0 34px; }
+    .ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 34px; }
+    .chip { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); padding: 6px 9px; }
+
+    .mark { position: relative; display: grid; place-items: center; padding: 48px; overflow: hidden; }
+    .mark::before { content: ""; position: absolute; inset: 0; background:
+        linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 48px 48px,
+        linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0 / 48px 48px; opacity: .55; }
+    .mark::after { content: ""; position: absolute; width: 70%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(194,18,138,.35), rgba(91,82,255,.12) 55%, transparent 70%); filter: blur(20px); }
+    .mark img { position: relative; z-index: 1; width: min(78%, 340px); height: auto; }
+
+    .festival { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 28px; border-bottom: 1px solid var(--line); transition: background .15s; }
+    .festival:hover { background: var(--panel); }
+    .festival .name { font-size: 20px; font-weight: 700; margin-top: 6px; }
+    .festival .go { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--text); white-space: nowrap; }
+    .num { display: inline-block; min-width: 26px; padding: 2px 6px; margin-right: 10px; background: var(--red); color: #fff; font-family: var(--mono); font-size: 11px; text-align: center; }
+
+    footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 18px 28px; }
+    footer a:hover { color: var(--text); }
+
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-copy { padding: 48px 24px 40px; border-right: 0; border-bottom: 1px solid var(--line); }
+      .mark { min-height: 260px; }
+      nav, .festival, footer { padding-left: 20px; padding-right: 20px; }
+      .festival { flex-direction: column; align-items: flex-start; }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <img class="logo" src="danceid-logo.png" alt="DanceID" width="594" height="121" />
-      <h1>The festival app for dancers</h1>
-      <p>One app for social dance festivals: tickets, program, classes, partner finding, shared rooms and everything dancers need to travel to the event.</p>
-    </div>
-  </header>
+  <div class="frame">
+    <nav>
+      <a href="/" aria-label="DanceID"><img src="danceid-logo-white.png" alt="DanceID" width="594" height="121" /></a>
+      <a class="btn" href="mailto:vasco.martins@aukbit.com?subject=DanceID%20for%20my%20festival">Contact</a>
+    </nav>
 
-  <main class="wrap">
-    <section>
-      <h2>For dancers</h2>
-      <div class="grid">
-        <div class="card"><div class="ico">🎟️</div><h3>Tickets on the phone</h3><p>Buy passes, milonga nights and show seats, and enter with a QR code at the door.</p></div>
-        <div class="card"><div class="ico">💃</div><h3>Classes &amp; partners</h3><p>Book workshops by level and find a leader or follower for each class.</p></div>
-        <div class="card"><div class="ico">📅</div><h3>Program &amp; artists</h3><p>The full schedule, venues and artists, with live updates from the organizers.</p></div>
-        <div class="card"><div class="ico">🛏️</div><h3>Share a room</h3><p>Dancers with a spare bed host dancers who need one, close to the venues.</p></div>
-        <div class="card"><div class="ico">✈️</div><h3>Travel &amp; stay</h3><p>Most dancers travel to the festival: flights, trains, airport pickups, hotels near the venue and things to do in the city.</p></div>
-        <div class="card"><div class="ico">💬</div><h3>Messages</h3><p>Talk to other dancers and to the festival team inside the app.</p></div>
-      </div>
-    </section>
-
-    <section>
-      <h2>For organizers</h2>
-      <p class="lead">Each festival gets its own branded app and web address, with a management area for sales, prices, class places, door check-in, announcements and the festival team.</p>
-    </section>
-
-    <section>
-      <h2>Festivals on DanceID</h2>
-      <div class="fest">
-        <div class="card">
-          <span class="tag">26 – 30 May 2027 · Lisbon, Portugal</span>
-          <h3>Lisbon Tango Festival</h3>
-          <p>Five days of Argentine tango in Lisbon: workshops with international maestros, milongas every night and a Tango &amp; Fado live show at the historic Voz do Operário ballroom. Dancers come from all over Europe and beyond.</p>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="mono">01 / For festival organizers</div>
+        <h1>Your festival.<br />Its own <span class="accent">app.</span></h1>
+        <p class="lead">Sell tickets, fill classes with balanced leaders and followers, check dancers in at the door and talk to them before the festival. One app with your name, on your own web address.</p>
+        <div class="ctas">
+          <a class="btn primary" href="mailto:vasco.martins@aukbit.com?subject=DanceID%20for%20my%20festival">Talk to us</a>
+          <a class="btn" href="https://lusitango.danceid.net">See it live ↗</a>
+        </div>
+        <div class="chips">
+          <span class="chip">Your brand &amp; domain</span>
+          <span class="chip">Tickets &amp; QR check-in</span>
+          <span class="chip">Hosted in the EU</span>
         </div>
       </div>
+      <div class="mark" aria-hidden="true">
+        <img src="danceid-logo.png" alt="" width="594" height="121" />
+      </div>
     </section>
-  </main>
 
-  <footer>
-    <div class="wrap">
-      DanceID · Blueaukbit, Lda · Portugal · <a href="mailto:vasco.martins@aukbit.com">vasco.martins@aukbit.com</a>
-    </div>
-  </footer>
+    <a class="festival" href="https://lusitango.danceid.net">
+      <div>
+        <div class="mono"><span class="num">01</span>Running on DanceID · 26–30 May 2027 · Lisbon</div>
+        <div class="name">Lisbon Tango Festival</div>
+      </div>
+      <span class="go">Open app ↗</span>
+    </a>
+
+    <footer class="mono">
+      <span>© 2026 DanceID · Blueaukbit, Lda</span>
+      <a href="mailto:vasco.martins@aukbit.com">vasco.martins@aukbit.com</a>
+    </footer>
+  </div>
 </body>
 </html>
