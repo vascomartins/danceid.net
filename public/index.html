@@ -53,6 +53,25 @@
     .festival .go { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--text); white-space: nowrap; }
     .num { display: inline-block; min-width: 26px; padding: 2px 6px; margin-right: 10px; background: var(--red); color: #fff; font-family: var(--mono); font-size: 11px; text-align: center; }
 
+
+    .features { border-bottom: 1px solid var(--line); }
+    .features-head { padding: 28px 28px 0; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 22px; border-top: 1px solid var(--line); }
+    .feat { padding: 28px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .feat:nth-child(3n) { border-right: 0; }
+    .feat:nth-last-child(-n+3) { border-bottom: 0; }
+    .feat .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+    .feat .icon { font-size: 26px; line-height: 1; }
+    .feat h3 { font-size: 22px; letter-spacing: -.01em; margin: 0 0 8px; }
+    .feat p { margin: 0; color: var(--muted); line-height: 1.55; font-size: 15px; }
+    .n1{background:#DE0124}.n2{background:#C2128A}.n3{background:#9C066A}.n4{background:#780A91}.n5{background:#4B12D6}.n6{background:#2B24FF}
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .feat { border-right: 0 !important; border-bottom: 1px solid var(--line) !important; padding: 24px 20px; }
+      .feat:last-child { border-bottom: 0 !important; }
+      .features-head { padding: 24px 20px 0; }
+    }
+
     footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 18px 28px; }
     footer a:hover { color: var(--text); }
 
@@ -82,9 +101,10 @@
           <a class="btn" href="https://lusitango.danceid.net">See it live ↗</a>
         </div>
         <div class="chips">
-          <span class="chip">Your brand &amp; domain</span>
-          <span class="chip">Tickets &amp; QR check-in</span>
-          <span class="chip">Hosted in the EU</span>
+          <span class="chip">Integrated payments</span>
+          <span class="chip">QR check-in</span>
+          <span class="chip">Travel programs</span>
+          <span class="chip">Taxi dancers</span>
         </div>
       </div>
       <div class="mark" aria-hidden="true">
@@ -92,9 +112,46 @@
       </div>
     </section>
 
+
+    <section class="features">
+      <div class="features-head mono">02 / What your festival gets</div>
+      <div class="grid">
+        <div class="feat">
+          <div class="top"><span class="icon">🎟️</span><span class="num n1">01</span></div>
+          <h3>Payments &amp; QR tickets</h3>
+          <p>Dancers pay inside the app with card or wallet. Every ticket is a QR code, scanned and validated at the door.</p>
+        </div>
+        <div class="feat">
+          <div class="top"><span class="icon">✈️</span><span class="num n2">02</span></div>
+          <h3>Travel programs</h3>
+          <p>Flights, airport pickups, hotels near the venue and city tours, offered to every dancer who travels to your festival.</p>
+        </div>
+        <div class="feat">
+          <div class="top"><span class="icon">💃</span><span class="num n3">03</span></div>
+          <h3>Taxi dancers</h3>
+          <p>Dancers book a taxi dancer for milongas and practice, straight from the festival app.</p>
+        </div>
+        <div class="feat">
+          <div class="top"><span class="icon">⚖️</span><span class="num n4">04</span></div>
+          <h3>Balanced classes</h3>
+          <p>Workshops fill by role, so every class keeps leaders and followers in balance.</p>
+        </div>
+        <div class="feat">
+          <div class="top"><span class="icon">🛏️</span><span class="num n5">05</span></div>
+          <h3>Shared rooms</h3>
+          <p>Dancers with a spare bed host dancers who need one, close to the venues.</p>
+        </div>
+        <div class="feat">
+          <div class="top"><span class="icon">📊</span><span class="num n6">06</span></div>
+          <h3>Organizer dashboard</h3>
+          <p>Sales, prices, class places, door check-in, announcements and messages with dancers, live.</p>
+        </div>
+      </div>
+    </section>
+
     <a class="festival" href="https://lusitango.danceid.net">
       <div>
-        <div class="mono"><span class="num">01</span>Running on DanceID · 26–30 May 2027 · Lisbon</div>
+        <div class="mono"><span class="num">03</span>Running on DanceID · 26–30 May 2027 · Lisbon</div>
         <div class="name">Lisbon Tango Festival</div>
       </div>
       <span class="go">Open app ↗</span>
