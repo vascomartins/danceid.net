@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#7B709E"/>
+  <circle cx="200" cy="200" r="165" fill="#8C82AE" opacity="0.45"/>
+  <!-- Shoulders -->
+  <path d="M98 400c0-68 42-108 102-108s102 40 102 108" fill="#0F93A6"/>
+  <path d="M158 292l42 48 42-48" fill="#EBF4F6"/>
+  <rect x="180" y="244" width="40" height="58" rx="18" fill="#E2B491"/>
+  <!-- Head -->
+  <ellipse cx="200" cy="192" rx="56" ry="68" fill="#F0C7A5"/>
+  <!-- Hair -->
+  <path d="M142 184c0-50 24-78 58-78s58 28 58 78c-12-26-30-38-58-38s-46 12-58 38z" fill="#3B2314"/>
+  <!-- Beard -->
+  <path d="M148 206c6 38 26 58 52 58s46-20 52-58c-10 18-26 28-52 28s-42-10-52-28z" fill="#3B2314"/>
+  <!-- Headphones -->
+  <path d="M134 192c0-48 30-86 66-86s66 38 66 86" stroke="#2E2532" stroke-width="12" fill="none"/>
+  <rect x="122" y="168" width="22" height="48" rx="10" fill="#F4D35E"/>
+  <rect x="256" y="168" width="22" height="48" rx="10" fill="#F4D35E"/>
+</svg>

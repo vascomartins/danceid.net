@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#0F93A6"/>
+  <circle cx="200" cy="200" r="170" fill="#18A8BD" opacity="0.4"/>
+  <!-- Valentín (left) -->
+  <g transform="translate(-40, 14)">
+    <path d="M110 386c0-58 34-92 80-92s80 34 80 92" fill="#2E2532"/>
+    <path d="M158 294l32 40 32-40" fill="#E6F5F7"/>
+    <rect x="174" y="250" width="32" height="52" rx="14" fill="#E2B491"/>
+    <ellipse cx="190" cy="202" rx="46" ry="56" fill="#ECC1A0"/>
+    <path d="M142 194c-2-44 18-68 50-68 24 0 46 18 46 66-12-22-26-30-48-30-20 0-36 10-48 32z" fill="#D9A836"/>
+    <!-- Glasses -->
+    <rect x="155" y="192" width="28" height="18" rx="7" stroke="#5A3921" stroke-width="4" fill="none"/>
+    <rect x="197" y="192" width="28" height="18" rx="7" stroke="#5A3921" stroke-width="4" fill="none"/>
+    <line x1="183" y1="200" x2="197" y2="200" stroke="#5A3921" stroke-width="4"/>
+  </g>
+  <!-- Chiara (right) -->
+  <g transform="translate(52, 22)">
+    <path d="M238 190c18 28 24 88 10 132-12 36-50 40-72 22" fill="#E3B33C"/>
+    <path d="M126 378c0-54 30-86 74-86s74 32 74 86" fill="#F4D35E"/>
+    <rect x="186" y="248" width="28" height="48" rx="12" fill="#E5B996"/>
+    <ellipse cx="200" cy="200" rx="44" ry="54" fill="#F0C7A5"/>
+    <path d="M154 200c0-44 20-70 48-70s50 26 50 72c-16-26-34-34-54-34-18 0-32 10-44 32z" fill="#E3B33C"/>
+  </g>
+</svg>

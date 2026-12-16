@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="DanceID">
+  <defs>
+    <linearGradient id="danceid-fav-grad" x1="4" y1="32" x2="60" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EE0022" />
+      <stop offset="35%" stop-color="#A60062" />
+      <stop offset="70%" stop-color="#6400B8" />
+      <stop offset="100%" stop-color="#0E0AFF" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#FFFFFF" />
+  <g fill="url(#danceid-fav-grad)">
+    <g transform="translate(27, 0) scale(-1, 1)">
+      <text x="2" y="45" font-family="Montserrat, -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="900">D</text>
+    </g>
+    <rect x="29.5" y="18" width="5" height="27" rx="1.5" />
+    <text x="37" y="45" font-family="Montserrat, -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="900">D</text>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 645 129" fill="none" role="img" aria-label="DanceID">
+  <defs>
+    <linearGradient id="danceid-grad" x1="0" y1="64.5" x2="645" y2="64.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EE0022" />
+      <stop offset="33%" stop-color="#A60062" />
+      <stop offset="66%" stop-color="#6400B8" />
+      <stop offset="100%" stop-color="#0E0AFF" />
+    </linearGradient>
+  </defs>
+  <g fill="url(#danceid-grad)">
+    <!-- D -->
+    <path fill-rule="evenodd" d="M6 6h46c36 0 62 24 62 58.5S88 123 52 123H6V6zm26 24v69h20c21 0 35-14 35-34.5S73 30 52 30H32z" />
+    <!-- A (stylized triangle + base bar) -->
+    <path d="M148 45l14 38h-28l14-38z" />
+    <path d="M131 100h34l9 23h-52l9-23z" />
+    <!-- N -->
+    <path d="M164 6h42l54 78V6h26v117h-28l-56-81v81h-2L164 6z" />
+    <!-- C + E interlocked -->
+    <path fill-rule="evenodd" d="M352 6h105v24h-46v22h24v25h-24v22h46v24H352c18-1 33-9 44-21l-17-16c-7 7-16 11-26 11-19 0-34-14.5-34-32.5S334 32 353 32c10 0 19 4 26 11l17-16C385 15 370 7 352 6z" />
+    <!-- I -->
+    <path d="M483 6h26v117h-26V6z" />
+    <!-- D -->
+    <path fill-rule="evenodd" d="M530 6h46c36 0 62 24 62 58.5S612 123 576 123h-46V6zm26 24v69h20c21 0 35-14 35-34.5S597 30 576 30h-20z" />
+  </g>
+</svg>

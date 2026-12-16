@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F4D35E"/>
+  <circle cx="200" cy="200" r="170" fill="#F8DE7E" opacity="0.45"/>
+  <!-- Mateo (left) -->
+  <g transform="translate(-38, 12)">
+    <path d="M110 388c0-58 34-92 80-92s80 34 80 92" fill="#7B709E"/>
+    <path d="M158 296l32 38 32-38" fill="#EBF4F6"/>
+    <path d="M184 316h12l4 72h-20l4-72z" fill="#5D537D"/>
+    <rect x="174" y="252" width="32" height="52" rx="14" fill="#E5B996"/>
+    <ellipse cx="190" cy="204" rx="48" ry="58" fill="#F0C7A5"/>
+    <path d="M142 192c0-42 20-66 48-66s48 24 48 66c-6-22-22-34-48-34s-42 12-48 34z" fill="#3B2314"/>
+    <path d="M144 214c4 32 22 50 46 50s42-18 46-50c-8 16-22 24-46 24s-38-8-46-24z" fill="#3B2314"/>
+  </g>
+  <!-- Sofia (right) -->
+  <g transform="translate(52, 20)">
+    <path d="M126 380c0-54 30-86 74-86s74 32 74 86" fill="#E4579B"/>
+    <path d="M168 294c10 18 22 26 32 26s22-8 32-26" fill="#F0C7A5"/>
+    <rect x="186" y="250" width="28" height="48" rx="12" fill="#E5B996"/>
+    <ellipse cx="200" cy="202" rx="44" ry="54" fill="#F0C7A5"/>
+    <path d="M152 198c0-44 22-70 48-70s50 26 50 70c-12-26-30-38-50-38s-36 12-48 38z" fill="#5A2D1A"/>
+    <circle cx="236" cy="176" r="14" fill="#E4579B"/>
+    <circle cx="236" cy="176" r="5" fill="#F4D35E"/>
+  </g>
+</svg>
