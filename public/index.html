@@ -3,12 +3,80 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>DanceID · A unique web experience for your festival</title>
+  <title>DanceID · Dance Festival App, Ticketing &amp; QR Check-In Platform</title>
+  <link rel="canonical" href="https://danceid.net/" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <meta name="description" content="DanceID gives dance festivals their own app: tickets and QR check-in, classes balanced by leaders and followers, shared rooms and messages with dancers." />
+  <meta name="description" content="DanceID gives dance festivals their own branded web app: integrated payments and QR door check-in, leader/follower balanced classes, taxi dancers, travel programs, shared rooms, and a live organizer dashboard." />
+  <meta name="keywords" content="dance festival app, dance festival software, tango festival platform, dance event ticketing, QR check-in, leader follower class balance, taxi dancers, festival organizer dashboard, DanceID" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="DanceID · Blueaukbit, Lda" />
   <meta name='impact-site-verification' value='178059d5-8a2f-4f41-bfb3-ea88dc097555'>
   <meta name="theme-color" content="#0B0B0D" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DanceID" />
+  <meta property="og:url" content="https://danceid.net/" />
+  <meta property="og:title" content="DanceID · A unique web experience for your dance festival" />
+  <meta property="og:description" content="Your own branded dance festival app with integrated payments, QR check-in, role-balanced classes, taxi dancers, travel programs, shared rooms, and live organizer tools." />
+  <meta property="og:image" content="https://danceid.net/danceid-logo.png" />
+  <meta property="og:image:alt" content="DanceID — Dance Festival Platform" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DanceID · A unique web experience for your dance festival" />
+  <meta name="twitter:description" content="Branded dance festival apps with integrated payments, QR check-in, role-balanced classes, taxi dancers, shared rooms, and a live organizer dashboard." />
+  <meta name="twitter:image" content="https://danceid.net/danceid-logo.png" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://danceid.net/#organization",
+        "name": "DanceID",
+        "legalName": "Blueaukbit, Lda",
+        "url": "https://danceid.net/",
+        "logo": "https://danceid.net/danceid-logo.png",
+        "email": "mailto:info@danceid.website",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "info@danceid.website",
+          "contactType": "sales"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://danceid.net/#website",
+        "url": "https://danceid.net/",
+        "name": "DanceID",
+        "publisher": { "@id": "https://danceid.net/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://danceid.net/#app",
+        "name": "DanceID Festival Platform",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, iOS, Android",
+        "url": "https://danceid.net/",
+        "provider": { "@id": "https://danceid.net/#organization" },
+        "description": "All-in-one branded web app platform for dance festivals: integrated card and wallet payments, QR ticket check-in, leader/follower balanced workshops, taxi dancer bookings, travel programs, shared rooms, and a live organizer dashboard.",
+        "featureList": [
+          "Integrated payments and QR door check-in",
+          "Travel programs for flights, airport pickups, hotels, and city tours",
+          "Taxi dancer booking for milongas and practice",
+          "Leader and follower role-balanced classes",
+          "Shared rooms between dancers",
+          "Live organizer dashboard for sales, prices, classes, announcements, and messaging"
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
     :root {
       --bg: #0B0B0D; --panel: #121216; --line: #24242B; --text: #F2F1F5; --muted: #9A98A6; --dim: #6B6977;
@@ -31,6 +99,7 @@
     .btn.primary:hover { background: #fff; }
     nav .btn { padding: 10px 14px; }
 
+    main { flex: 1; display: flex; flex-direction: column; }
     .hero { flex: 1; display: grid; grid-template-columns: 1.15fr .85fr; border-bottom: 1px solid var(--line); }
     .hero-copy { padding: 72px 48px 64px; display: flex; flex-direction: column; justify-content: center; border-right: 1px solid var(--line); }
     h1 { font-size: clamp(40px, 5.6vw, 76px); line-height: 1.02; letter-spacing: -.035em; font-weight: 800; margin: 22px 0 26px; }
@@ -53,9 +122,8 @@
     .festival .go { font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--text); white-space: nowrap; }
     .num { display: inline-block; min-width: 26px; padding: 2px 6px; margin-right: 10px; background: var(--red); color: #fff; font-family: var(--mono); font-size: 11px; text-align: center; }
 
-
     .features { border-bottom: 1px solid var(--line); }
-    .features-head { padding: 28px 28px 0; }
+    .features-head { padding: 28px 28px 0; margin: 0; font-weight: 400; }
     .grid { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 22px; border-top: 1px solid var(--line); }
     .feat { padding: 28px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
     .feat:nth-child(3n) { border-right: 0; }
@@ -86,77 +154,80 @@
 </head>
 <body>
   <div class="frame">
-    <nav>
-      <a href="/" aria-label="DanceID"><img src="danceid-logo-white.png" alt="DanceID" width="594" height="121" /></a>
-      <a class="btn" href="mailto:info@danceid.website?subject=DanceID%20for%20my%20festival">Contact</a>
-    </nav>
+    <header>
+      <nav aria-label="Primary">
+        <a href="/" aria-label="DanceID Home"><img src="danceid-logo-white.png" alt="DanceID — Dance Festival Platform" width="594" height="121" /></a>
+        <a class="btn" href="mailto:info@danceid.website?subject=DanceID%20for%20my%20festival">Contact</a>
+      </nav>
+    </header>
 
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="mono">01 / For festival organizers</div>
-        <h1>Your unique festival deserves a <span class="accent">unique web experience.</span></h1>
-        <p class="lead">We set up your festival’s app from start to finish, with a fully integrated and secure payment system. You focus on what you do best. We take care of the rest.</p>
-        <div class="ctas">
-          <a class="btn primary" href="mailto:info@danceid.website?subject=DanceID%20for%20my%20festival">Talk to us</a>
-          <a class="btn" href="/demo/">Try interactive demo →</a>
-          <a class="btn" href="https://lusitango.danceid.net">See it live ↗</a>
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="mono">01 / For festival organizers</div>
+          <h1>Your unique festival deserves a <span class="accent">unique web experience.</span></h1>
+          <p class="lead">We set up your festival’s app from start to finish, with a fully integrated and secure payment system. You focus on what you do best. We take care of the rest.</p>
+          <div class="ctas">
+            <a class="btn primary" href="mailto:info@danceid.website?subject=DanceID%20for%20my%20festival">Talk to us</a>
+            <a class="btn" href="/demo/">Try interactive demo →</a>
+            <a class="btn" href="https://lusitango.danceid.net">See it live ↗</a>
+          </div>
+          <div class="chips">
+            <span class="chip">Integrated payments</span>
+            <span class="chip">QR check-in</span>
+            <span class="chip">Travel programs</span>
+            <span class="chip">Taxi dancers</span>
+          </div>
         </div>
-        <div class="chips">
-          <span class="chip">Integrated payments</span>
-          <span class="chip">QR check-in</span>
-          <span class="chip">Travel programs</span>
-          <span class="chip">Taxi dancers</span>
+        <div class="mark" aria-hidden="true">
+          <img src="danceid-logo.png" alt="" width="594" height="121" />
         </div>
-      </div>
-      <div class="mark" aria-hidden="true">
-        <img src="danceid-logo.png" alt="" width="594" height="121" />
-      </div>
-    </section>
+      </section>
 
+      <section class="features" aria-labelledby="features-heading">
+        <h2 id="features-heading" class="features-head mono">02 / What your festival gets</h2>
+        <div class="grid">
+          <div class="feat">
+            <div class="top"><span class="icon"><svg viewBox="0 0 32 32" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="26" height="18" rx="2"/><path d="M20 7v18" stroke-dasharray="2 2.5"/><rect x="7" y="11" width="9" height="10" rx="1"/><path d="M10 14h1M13 14h0M10 18h3M13 17v1M24 13v6"/></svg></span><span class="num n1">01</span></div>
+            <h3>Payments &amp; QR tickets</h3>
+            <p>Dancers pay inside the app with card or wallet. Every ticket is a QR code, scanned and validated at the door.</p>
+          </div>
+          <div class="feat">
+            <div class="top"><span class="icon"><svg viewBox="0 0 32 32" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17.5h9l6-9.5h3l-3.5 9.5H24l2.5-3h2.5l-1.8 4.5 1.8 4.5H26.5L24 20.5h-6.5L21 30h-3l-6-9.5H3c-1 0-1.5-.7-1.5-1.5s.5-1.5 1.5-1.5z"/></svg></span><span class="num n2">02</span></div>
+            <h3>Travel programs</h3>
+            <p>Flights, airport pickups, hotels near the venue and city tours, offered to every dancer who travels to your festival.</p>
+          </div>
+          <div class="feat">
+            <div class="top"><span class="icon"><svg viewBox="0 0 32 32" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11.5" cy="5.5" r="2.5"/><circle cx="20.5" cy="6.5" r="2.5"/><path d="M12 9l-1.5 8 -3 10M10.5 17l3.5 4 -1 6M20 10l1 7 3.5 10M21 17l-3.5 4 .5 6M12 12l8 .5M20 12.5l5-4"/></svg></span><span class="num n3">03</span></div>
+            <h3>Taxi dancers</h3>
+            <p>Dancers book a taxi dancer for milongas and practice, straight from the festival app.</p>
+          </div>
+          <div class="feat">
+            <div class="top"><span class="icon"><svg viewBox="0 0 32 32" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5v22M9 27h14M6 9h20"/><path d="M6 9l-4 8a4 4 0 008 0zM26 9l-4 8a4 4 0 008 0z"/><circle cx="16" cy="5" r="1.2"/></svg></span><span class="num n4">04</span></div>
+            <h3>Balanced classes</h3>
+            <p>Workshops fill by role, so every class keeps leaders and followers in balance.</p>
+          </div>
+          <div class="feat">
+            <div class="top"><span class="icon"><svg viewBox="0 0 32 32" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9v17M3 20h26v6M29 20v-4a4 4 0 00-4-4H14v8"/><circle cx="8.5" cy="15.5" r="2.5"/></svg></span><span class="num n5">05</span></div>
+            <h3>Shared rooms</h3>
+            <p>Dancers with a spare bed host dancers who need one, close to the venues.</p>
+          </div>
+          <div class="feat">
+            <div class="top"><span class="icon"><svg viewBox="0 0 32 32" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="26" height="24" rx="2"/><path d="M9 22v-6M14 22v-10M19 22v-4M24 22V9"/></svg></span><span class="num n6">06</span></div>
+            <h3>Organizer dashboard</h3>
+            <p>Sales, prices, class places, door check-in, announcements and messages with dancers, live.</p>
+          </div>
+        </div>
+      </section>
 
-    <section class="features">
-      <div class="features-head mono">02 / What your festival gets</div>
-      <div class="grid">
-        <div class="feat">
-          <div class="top"><span class="icon"><svg viewBox="0 0 32 32" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="26" height="18" rx="2"/><path d="M20 7v18" stroke-dasharray="2 2.5"/><rect x="7" y="11" width="9" height="10" rx="1"/><path d="M10 14h1M13 14h0M10 18h3M13 17v1M24 13v6"/></svg></span><span class="num n1">01</span></div>
-          <h3>Payments &amp; QR tickets</h3>
-          <p>Dancers pay inside the app with card or wallet. Every ticket is a QR code, scanned and validated at the door.</p>
+      <a class="festival" href="https://lusitango.danceid.net">
+        <div>
+          <div class="mono"><span class="num">03</span>Running on DanceID · 26–30 May 2027 · Lisbon</div>
+          <div class="name">Lisbon Tango Festival</div>
         </div>
-        <div class="feat">
-          <div class="top"><span class="icon"><svg viewBox="0 0 32 32" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17.5h9l6-9.5h3l-3.5 9.5H24l2.5-3h2.5l-1.8 4.5 1.8 4.5H26.5L24 20.5h-6.5L21 30h-3l-6-9.5H3c-1 0-1.5-.7-1.5-1.5s.5-1.5 1.5-1.5z"/></svg></span><span class="num n2">02</span></div>
-          <h3>Travel programs</h3>
-          <p>Flights, airport pickups, hotels near the venue and city tours, offered to every dancer who travels to your festival.</p>
-        </div>
-        <div class="feat">
-          <div class="top"><span class="icon"><svg viewBox="0 0 32 32" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11.5" cy="5.5" r="2.5"/><circle cx="20.5" cy="6.5" r="2.5"/><path d="M12 9l-1.5 8 -3 10M10.5 17l3.5 4 -1 6M20 10l1 7 3.5 10M21 17l-3.5 4 .5 6M12 12l8 .5M20 12.5l5-4"/></svg></span><span class="num n3">03</span></div>
-          <h3>Taxi dancers</h3>
-          <p>Dancers book a taxi dancer for milongas and practice, straight from the festival app.</p>
-        </div>
-        <div class="feat">
-          <div class="top"><span class="icon"><svg viewBox="0 0 32 32" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5v22M9 27h14M6 9h20"/><path d="M6 9l-4 8a4 4 0 008 0zM26 9l-4 8a4 4 0 008 0z"/><circle cx="16" cy="5" r="1.2"/></svg></span><span class="num n4">04</span></div>
-          <h3>Balanced classes</h3>
-          <p>Workshops fill by role, so every class keeps leaders and followers in balance.</p>
-        </div>
-        <div class="feat">
-          <div class="top"><span class="icon"><svg viewBox="0 0 32 32" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9v17M3 20h26v6M29 20v-4a4 4 0 00-4-4H14v8"/><circle cx="8.5" cy="15.5" r="2.5"/></svg></span><span class="num n5">05</span></div>
-          <h3>Shared rooms</h3>
-          <p>Dancers with a spare bed host dancers who need one, close to the venues.</p>
-        </div>
-        <div class="feat">
-          <div class="top"><span class="icon"><svg viewBox="0 0 32 32" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="26" height="24" rx="2"/><path d="M9 22v-6M14 22v-10M19 22v-4M24 22V9"/></svg></span><span class="num n6">06</span></div>
-          <h3>Organizer dashboard</h3>
-          <p>Sales, prices, class places, door check-in, announcements and messages with dancers, live.</p>
-        </div>
-      </div>
-    </section>
-
-    <a class="festival" href="https://lusitango.danceid.net">
-      <div>
-        <div class="mono"><span class="num">03</span>Running on DanceID · 26–30 May 2027 · Lisbon</div>
-        <div class="name">Lisbon Tango Festival</div>
-      </div>
-      <span class="go">Open app ↗</span>
-    </a>
+        <span class="go">Open app ↗</span>
+      </a>
+    </main>
 
     <footer class="mono">
       <span>© 2026 DanceID · Blueaukbit, Lda</span>
