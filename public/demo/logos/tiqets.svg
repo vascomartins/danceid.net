@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 36" fill="none" role="img" aria-label="Tiqets">
+  <rect x="2" y="4" width="28" height="28" rx="7" fill="#5B388F"/>
+  <path d="M10 12h12v3.4h-4.2V25h-3.6v-9.6H10V12z" fill="#FFFFFF"/>
+  <text x="37" y="25.5" fill="#5B388F" font-family="Montserrat, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4">Tiqets</text>
+</svg>

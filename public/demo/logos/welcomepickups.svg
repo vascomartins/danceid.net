@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 36" fill="none" role="img" aria-label="Welcome Pickups">
+  <circle cx="18" cy="18" r="16" fill="#141E2C"/>
+  <circle cx="18" cy="14" r="3.4" stroke="#FFFFFF" stroke-width="2.4"/>
+  <path d="M10.5 16.5L15.2 23.2M25.5 16.5L20.8 23.2" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="42" y="24.5" fill="#141E2C" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" font-weight="700" letter-spacing="-0.2">Welcome Pickups</text>
+</svg>
