@@ -1,10 +1,10 @@
 {
-  "name": "Example Tango Weekend",
-  "short_name": "Example",
+  "name": "DanceID Platform",
+  "short_name": "DanceID",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#06252F",
-  "theme_color": "#06252F",
+  "background_color": "#2e2532",
+  "theme_color": "#2e2532",
   "icons": [
     {
       "src": "/icon-192.png",
